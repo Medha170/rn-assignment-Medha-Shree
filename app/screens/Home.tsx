@@ -47,7 +47,7 @@ const Home = () => {
   const addTask = () => {
     if (taskText.trim() !== "") {
       const newTask: Task = {
-        id: Date.now(),
+        id: Date.now().toString(),
         title: taskText,
         completed: false,
       };

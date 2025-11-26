@@ -1,19 +1,19 @@
 import { StyleSheet, Text, View, TouchableOpacity } from "react-native";
 import React from "react";
 
-export type Task = {
-  id: string | number;
+export interface Task {
+  id: string;
   title: string;
   completed: boolean;
 };
 
-type Props = {
+interface TaskItemProps {
   task: Task;
   onToggle: (id: Task["id"]) => void;
   onDelete: (id: Task["id"]) => void;
-};
+}
 
-export const TaskItem: React.FC<Props> = ({ task, onToggle, onDelete }) => {
+export const TaskItem =({ task, onToggle, onDelete } : TaskItemProps) => {
   return (
     <View style={styles.itemContainer}>
       <TouchableOpacity
