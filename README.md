@@ -1,50 +1,63 @@
-# Welcome to your Expo app 👋
+# React Native Assignment A: Simple To-Do List
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This is a simple To-Do List application built with React Native and Expo. It allows users to add tasks, toggle them as completed, and delete them. The app also features local data persistence, so tasks remain saved even after the app is closed.
 
-## Get started
+## 📱 Features
 
-1. Install dependencies
+* **Add Task:** Users can input text and add new items to the list.
+* **Toggle Completion:** Tap on a task to mark it as done (strikethrough style).
+* **Delete Task:** Tap "Delete" to remove a task from the list.
+* **Persistence (Stretch Goal):** Uses `AsyncStorage` to save tasks locally on the device.
 
-   ```bash
-   npm install
-   ```
+## 🛠 Tech Stack
 
-2. Start the app
+* **Framework:** React Native (Expo Managed Workflow)
+* **Routing:** Expo Router
+* **Storage:** `@react-native-async-storage/async-storage`
 
-   ```bash
-   npx expo start
-   ```
+## 🚀 How to Run the App
 
-In the output, you'll find options to open the app in a
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/Medha170/rn-assignment-Medha-Shree.git](https://github.com/Medha170/rn-assignment-Medha-Shree.git)
+    cd rn-assignment-Medha-Shree
+    ```
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    # or
+    yarn install
+    ```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+3.  **Start the server:**
+    ```bash
+    npx expo start
+    ```
 
-## Get a fresh project
+4.  **Run on device/emulator:**
+    * **Android:** Press `a` in the terminal (requires Android Studio emulator or connected device).
+    * **iOS:** Press `i` in the terminal (requires Xcode, Mac only).
+    * **Physical Device:** Download the "Expo Go" app and scan the QR code displayed in the terminal.
 
-When you're ready, run:
+## 📂 Folder Structure
 
-```bash
-npm run reset-project
-```
+```text
+/app
+  ├── index.tsx          # Main Entry Route
+  ├── _layout.tsx        # Layout configuration
+  ├── /screens
+  │    └── Home.tsx      # Main Application Logic & UI
+  └── /components
+       └── TaskItem.tsx  # Individual Task Component
+````
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 📦 Dependencies
 
-## Learn more
+  * `expo`: \~54.0.25 
+  * `react`: 19.1.0
+  * `react-native`: 0.81.5
+  * `@react-native-async-storage/async-storage`: Latest
+  * `react-native-safe-area-context`: Latest
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+<!-- end list -->
